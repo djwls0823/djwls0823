@@ -37,6 +37,15 @@ Notion과 Slack을 활용한 협업 과정과 HTTPS 기반 배포 환경을 경�
 - 사용자 인증 및 계정 관리 기능 구현
 - 게시글 및 댓글(대댓글) 기능
 - 사용자 기능(API) 설계 및 구현
+
+🕵️ [Detective Case](https://github.com/djwls0823/detective-case)
+> 용의자 진술과 현장 증거를 분석해 사건의 진실을 추리하는 웹 기반 추리 게임
+
+- Spring Boot · MyBatis · MySQL · Flyway 기반 게임 진행 API 구현
+- 익명 플레이어, 사건 세션, 심문, 증거, 힌트, 답안 판정 및 점수 시스템 설계
+- Vite · Vanilla JavaScript 프론트엔드와 REST API 연동
+- Codex를 활용한 AI 협업 개발 방식으로 구현하고, 기획·구조 설계·코드 검토를 직접 수행
+- - [Frontend Repository](프론트엔드_저장소_URL)
 ## 📫 Contact
 Email: maelstroms@naver.com
 <!--
