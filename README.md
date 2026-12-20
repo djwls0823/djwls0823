@@ -45,7 +45,7 @@ Notion과 Slack을 활용한 협업 과정과 HTTPS 기반 배포 환경을 경�
 - 익명 플레이어, 사건 세션, 심문, 증거, 힌트, 답안 판정 및 점수 시스템 설계
 - Vite · Vanilla JavaScript 프론트엔드와 REST API 연동
 - Codex를 활용한 AI 협업 개발 방식으로 구현하고, 기획·구조 설계·코드 검토를 직접 수행
-- - [Frontend Repository](프론트엔드_저장소_URL)
+- [Frontend Repository](프론트엔드_저장소_URL)
 ## 📫 Contact
 Email: maelstroms@naver.com
 <!--
