@@ -41,7 +41,7 @@ Java와 Spring Boot를 기반으로 REST API를 설계하고, JPA와 MyBatis를 
 
 **Tech Stack:** Java, Spring Boot, Spring Security, JPA, MyBatis, MariaDB
 
-[Repository](https://github.com/djwls0823/attaParuneVer3) [Notion](노션_attaParune_URL)
+[Repository](https://github.com/djwls0823/attaParuneVer3) | [Notion]([노션_attaParune_URL](https://spectacular-polyester-0b5.notion.site/atta-parune-1ec6d625693f802cb1ace897caf0e629))
 
 ### ☕ coffeeJava
 
@@ -54,7 +54,7 @@ Java와 Spring Boot를 기반으로 REST API를 설계하고, JPA와 MyBatis를 
 
 **Tech Stack:** Java, Spring Boot, Spring Security, MyBatis, MariaDB
 
-[Repository](https://github.com/djwls0823/coffee-java) [Notion](노션_attaParune_URL)
+[Repository](https://github.com/djwls0823/coffee-java) | [Notion](노션_attaParune_URL)
 
 ### 🕵️ Detective Case
 
@@ -67,4 +67,4 @@ Java와 Spring Boot를 기반으로 REST API를 설계하고, JPA와 MyBatis를 
 
 **Tech Stack:** Java, Spring Boot, MyBatis, MySQL, Flyway, JavaScript, Vite
 
-[Backend Repository](https://github.com/djwls0823/detective-case) | [Frontend Repository](https://github.com/djwls0823/detective-case-frontend) [Notion](노션_attaParune_URL)
+[Backend Repository](https://github.com/djwls0823/detective-case) | [Frontend Repository](https://github.com/djwls0823/detective-case-frontend) | [Notion](노션_attaParune_URL)
