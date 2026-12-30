@@ -67,4 +67,4 @@ Java와 Spring Boot를 기반으로 REST API를 설계하고, JPA와 MyBatis를 
 
 **Tech Stack:** Java, Spring Boot, MyBatis, MySQL, Flyway, JavaScript, Vite
 
-[Backend Repository](https://github.com/djwls0823/detective-case) | [Frontend Repository](https://github.com/djwls0823/detective-case-frontend) | [Notion](노션_attaParune_URL)
+[Backend Repository](https://github.com/djwls0823/detective-case) | [Frontend Repository](https://github.com/djwls0823/detective-case-frontend) | [Notion](https://app.notion.com/p/Detective-Case-946f849b51ab8234ab66819da3fdc53a)
