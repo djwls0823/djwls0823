@@ -54,7 +54,7 @@ Java와 Spring Boot를 기반으로 REST API를 설계하고, JPA와 MyBatis를 
 
 **Tech Stack:** Java, Spring Boot, Spring Security, MyBatis, MariaDB
 
-[Repository](https://github.com/djwls0823/coffee-java) | [Notion](노션_attaParune_URL)
+[Repository](https://github.com/djwls0823/coffee-java) | [Notion](https://hungry-option-04f.notion.site/coffeeJava-29b361a82e47801c9b1ae9d4ee882795)
 
 ### 🕵️ Detective Case
 
