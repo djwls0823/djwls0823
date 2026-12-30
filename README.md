@@ -41,7 +41,7 @@ Java와 Spring Boot를 기반으로 REST API를 설계하고, JPA와 MyBatis를 
 
 **Tech Stack:** Java, Spring Boot, Spring Security, JPA, MyBatis, MariaDB
 
-[Repository](https://github.com/djwls0823/attaParuneVer3) | [Notion]((https://spectacular-polyester-0b5.notion.site/atta-parune-1ec6d625693f802cb1ace897caf0e629))
+[Repository](https://github.com/djwls0823/attaParuneVer3) | [Notion](https://spectacular-polyester-0b5.notion.site/atta-parune-1ec6d625693f802cb1ace897caf0e629)
 
 ### ☕ coffeeJava
 
